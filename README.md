@@ -8,6 +8,15 @@ i wanted to make this as a replacement for picking up your phone getting distrac
 > **Notice**
 > Some features require wifi or internet connection
 
+## Links
+
+>[parts-list](./README.md#parts-list)
+
+>[setup](./README.md#setup)
+
+>[wiring](./README.md#wiring)
+
+>[server-logs](./README.md#server-logs)
 
 ## Parts List
 
@@ -30,7 +39,7 @@ i wanted to make this as a replacement for picking up your phone getting distrac
 You will need to add in details in the arduino_secrets.h file that are missing
 > These are necesarry for most functions of the device so are required for compilation
 
-You will then need to add the file location of arduino_secrets.h at line 11 of [`main.ino`](./main.ino)
+You will then need to add the file location of arduino_secrets.h at line 11 of [main.ino](./main.ino)
 > You can use exact or relative path
 
 If you have a different pin configuration to mine you will need to change the pin numbers
@@ -54,9 +63,14 @@ You need to wire your screen to your micro controller's GPIO pins. the pin order
 >Just an example of the wiring not an acurrate pcb design
 
 
+## Server Logs
 
+This function is essentially the client in a tcp client-server connection. It will print whatever data it receives from a connection continuously. There is an example of a server you can use written in python [server.py](./server.py). You could edit the python file to read from a text file or send exceptions from another program so you can get your servers logs without needing a monitor.
 
+## Credit 
 
+I used [lopaka.app](https://lopaka.app) to make the gui's for this project and would highly recommend it as it provides a helpeful and easy interface to simply design gui's using lots of different packages and screen sizes. See an example below.
 
+![example of lopaka.app](assets/lopaka-screenshot.png)
 
-
+I would also like to thank all of the people on forums and github issue pages who helped me with troubleshooting.
