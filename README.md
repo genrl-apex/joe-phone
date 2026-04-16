@@ -21,42 +21,42 @@ i wanted to make this as a replacement for picking up your phone getting distrac
 ## Parts List
 
 ### Screen Specs:
--- 2.8"
--- ILI9341
--- 240 * 320
--- TFT & SPI
--- LCD colour screen
+- 2.8"
+- ILI9341
+- 240 * 320
+- TFT & SPI
+- LCD colour screen
 
 ### Any Micro Controller:
--- I used a Waveshare ESP32-S3-Zero
--- Any micro controller should work as long as it can run compiled C
+- I used a Waveshare ESP32-S3-Zero
+- Any micro controller should work as long as it can run compiled C
 
 ### Momentary Switches:
--- You will need 3 momentary switches minimum but they usually come in larger amounts still at fairly cheap prices
+- You will need 3 momentary switches minimum but they usually come in larger amounts still at fairly cheap prices
 
 ---
 ## Setup
 You will need to add in details in the arduino_secrets.h file that are missing
 > These are necesarry for most functions of the device so are required for compilation
 
-You will then need to add the file location of arduino_secrets.h at line 11 of [main.ino](./main.ino)
-> You can use exact or relative path
+You will then need to add the file location of arduino_secrets.h at line 11 of [main.ino](src/main.ino)
+> Copy the format of the example file and fill in your information
 
 If you have a different pin configuration to mine you will need to change the pin numbers
-> Pin numbers at lines 17-22 and 32-34
+> Pin numbers at lines 17-22 and 32-34 in [main.ino](src/main.ino)
 
 Install (some may be pre-installed) the relevant packages
--- stdio.h
--- pthread.h
--- Arduino_GFX_Library.h
--- WiFi.h
--- WiFiClientSecure.h
+- stdio.h
+- pthread.h
+- Arduino_GFX_Library.h
+- WiFi.h
+- WiFiClientSecure.h
 
 > Use the arduino IDE package manager for easier install and compiling
 
 ## Wiring
 
-You need to wire your screen to your micro controller's GPIO pins. the pin order does not matter but there are standards/commonly used ones that make debug easier. See an exmple bellow
+You need to wire your screen to the relevant pins on your microcontroller. Check your boards pinout diagram to see which the pins support SPI. See an exmple bellow
 
 
 ![example of circuit](assets/circuit-example.png)
